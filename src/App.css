@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main: #0A0F1C;
+  --color-second: #243049;
+  --color-third: #1A2235;
+  --color-Green: #22C55E;
+  --font-Inter: "Inter", sans-serif;
+  --font-Space: "Space Grotesk", sans-serif;
+}
