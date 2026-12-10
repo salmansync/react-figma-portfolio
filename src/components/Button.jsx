@@ -1,12 +1,25 @@
-import Container from "./Container"
-import Flex from "./Flex"
+const Button = ({
+  btnName,
+  children,
+  className = "",
+  variant = "secondary",
+  type = "button",
+  onClick,
+}) => {
+  const variantClasses =
+    variant === "primary"
+      ? "bg-Green text-[#05110A] font-semibold hover:bg-Green/90"
+      : "bg-third text-white border border-[#243049] hover:text-[#05110A] hover:bg-Green hover:border-Green";
 
-
-const Button = ({btnName,className}) => {
   return (
-      <button className={`py-3.75 px-6.25 bg-third rounded-[10px] text-white hover:text-black hover:bg-Green ${className}`}>{btnName}
-      </button>
-  )
-}
+    <button
+      type={type}
+      onClick={onClick}
+      className={`inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-[10px] text-[14px] sm:text-[15px] font-medium transition-colors duration-200 cursor-pointer ${variantClasses} ${className}`}
+    >
+      {btnName || children}
+    </button>
+  );
+};
 
-export default Button
+export default Button;

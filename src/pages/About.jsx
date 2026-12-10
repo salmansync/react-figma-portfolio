@@ -1,9 +1,7 @@
-
+import AboutSection from "../layouts/About";
 
 const About = () => {
-  return (
-    <div>About</div>
-  )
-}
+  return <AboutSection />;
+};
 
-export default About
+export default About;

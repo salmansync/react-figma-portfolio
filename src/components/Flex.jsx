@@ -1,9 +1,9 @@
-
-
-const Flex = ({children,className}) => {
+const Flex = ({ children, className = "" }) => {
   return (
-      <div className={`flex justify-between items-center ${className}`}>{children}</div>
-  )
-}
+    <div className={`flex justify-between items-center ${className}`}>
+      {children}
+    </div>
+  );
+};
 
-export default Flex
+export default Flex;
